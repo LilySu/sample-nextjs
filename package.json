@@ -6,14 +6,17 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "node sammy.js; serve -s _static -l tcp://0.0.0.0:${PORT:-8080} -n",
+    "start": "node sammy.js; next start -p ${PORT:-8080}",
     "lint": "next lint"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@fal-ai/client": "^1.7.2",
+    "dotenv": "^17.2.3",
     "eslint-config-next": "^15.4.5",
+    "formidable": "^3.5.4",
     "next": "^15.4.5",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
